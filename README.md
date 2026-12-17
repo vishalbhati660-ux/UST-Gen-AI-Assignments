@@ -1,0 +1,1 @@
+# UST-Gen-AI-Assignments
